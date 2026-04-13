@@ -21,5 +21,5 @@ COPY src/. src/.
 COPY includes/. includes/.
 RUN npm run build
 
-EXPOSE 5811
+EXPOSE 58110
 CMD [ "npm", "start" ]
