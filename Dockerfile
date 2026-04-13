@@ -6,7 +6,7 @@ RUN mkdir /cs571
 ENV SEMESTER=s26
 ENV PRODUCT=hw10
 ENV ENV_NAME=prod
-ENV PORT=58111
+ENV PORT=58110
 ENV CS571_PUBLIC_CONFIG_PATH=/cs571/config.prod.public
 ENV CS571_PRIVATE_CONFIG_PATH=/cs571/config.prod.secret
 
@@ -21,5 +21,5 @@ COPY src/. src/.
 COPY includes/. includes/.
 RUN npm run build
 
-EXPOSE 58111
+EXPOSE 5811
 CMD [ "npm", "start" ]
